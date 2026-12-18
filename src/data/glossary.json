@@ -368,5 +368,118 @@
     "tags": ["registr", "ekosystem"],
     "related": ["LoTE", "OID4VCI"],
     "sources": []
+  },
+  "EBW": {
+    "abbr": "EBW",
+    "fullName": {
+      "cs": "Evropská podniková peněženka",
+      "en": "European Business Wallet"
+    },
+    "shortDescription": "Připravovaná evropská digitální peněženka pro hospodářské subjekty a veřejnou správu, navazující na rámec eIDAS.",
+    "longDescription": "Návrh COM(2025) 838 představuje samostatný právní rámec pro European Business Wallet. Má podporovat identifikaci organizací, správu atributů, mandátů a delegací, elektronický podpis či pečeť a bezpečné doručování. Politické dohody bylo dosaženo 11. prosince 2026; formální přijetí nařízení a technické prováděcí předpisy k 18. prosinci 2026 ještě nejsou dokončeny.",
+    "tags": [
+      "ekosystem",
+      "business-wallet",
+      "pravni"
+    ],
+    "related": [
+      "EUDIW",
+      "eIDAS",
+      "EBWOID",
+      "EDD",
+      "QERDS"
+    ],
+    "sources": [
+      {
+        "label": "Návrh nařízení COM(2025) 838",
+        "url": "https://eur-lex.europa.eu/legal-content/CS/TXT/?uri=CELEX:52025PC0838"
+      },
+      {
+        "label": "Rada EU – politická dohoda 11. prosince 2026",
+        "url": "https://www.consilium.europa.eu/en/press/press-releases/2026/12/11/european-business-wallets-council-and-parliament-strike-deal-on-digital-tools-to-simplify-interactions-with-public-authorities/"
+      }
+    ]
+  },
+  "EBWOID": {
+    "abbr": "EBWOID",
+    "fullName": {
+      "cs": "Identifikační údaje držitele evropské podnikové peněženky",
+      "en": "European Business Wallet Owner Identification Data"
+    },
+    "shortDescription": "Identifikační údaje organizace v navrhovaném rámci European Business Wallet, vydávané jako elektronická atestace atributů.",
+    "longDescription": "Články 8 a 9 návrhu COM(2025) 838 předpokládají atestaci minimálně s názvem subjektu a jeho jedinečným identifikátorem. Pro subjekty, které mají přidělený EUID, se počítá s jeho využitím. Schéma EBWOID a jeho technické profily budou dále specifikovány; nejde o pouhé přejmenování PID fyzické osoby.",
+    "tags": [
+      "credential",
+      "business-wallet",
+      "eidas"
+    ],
+    "related": [
+      "EBW",
+      "PID",
+      "EAA",
+      "QEAA",
+      "PuB-EAA"
+    ],
+    "sources": [
+      {
+        "label": "Návrh nařízení COM(2025) 838, čl. 8 a 9",
+        "url": "https://eur-lex.europa.eu/legal-content/CS/TXT/?uri=CELEX:52025PC0838"
+      }
+    ]
+  },
+  "EDD": {
+    "abbr": "EDD",
+    "fullName": {
+      "cs": "Evropský digitální adresář",
+      "en": "European Digital Directory"
+    },
+    "shortDescription": "Navrhovaný adresář pro vyhledávání a digitální adresování subjektů používajících European Business Wallet.",
+    "longDescription": "Článek 10 návrhu COM(2025) 838 předpokládá adresář provozovaný Evropskou komisí s webovým a strojově dostupným rozhraním. Jeho úlohou je mimo jiné podpořit komunikaci a dohledání digitálních adres pro elektronické doručování.",
+    "tags": [
+      "business-wallet",
+      "ekosystem",
+      "registr"
+    ],
+    "related": [
+      "EBW",
+      "EBWOID",
+      "QERDS"
+    ],
+    "sources": [
+      {
+        "label": "Návrh nařízení COM(2025) 838, čl. 10",
+        "url": "https://eur-lex.europa.eu/legal-content/CS/TXT/?uri=CELEX:52025PC0838"
+      }
+    ]
+  },
+  "QERDS": {
+    "abbr": "QERDS",
+    "fullName": {
+      "cs": "Kvalifikovaná služba elektronického doporučeného doručování",
+      "en": "Qualified Electronic Registered Delivery Service"
+    },
+    "shortDescription": "Kvalifikovaná služba vytvářející důvěru pro elektronické doručování s důkazy a právními domněnkami podle eIDAS.",
+    "longDescription": "Kvalifikované elektronické doporučené doručování je upraveno články 43 a 44 nařízení eIDAS. Návrh COM(2025) 838 počítá s jeho využitím jako důvěryhodného komunikačního kanálu evropských podnikových peněženek. Specifické interoperabilní profily pro EBW se dále připravují.",
+    "tags": [
+      "business-wallet",
+      "eidas",
+      "duvera"
+    ],
+    "related": [
+      "EBW",
+      "EDD",
+      "QTSP",
+      "eIDAS"
+    ],
+    "sources": [
+      {
+        "label": "Nařízení (EU) č. 910/2014, čl. 43 a 44",
+        "url": "https://eur-lex.europa.eu/eli/reg/2014/910/oj"
+      },
+      {
+        "label": "Návrh nařízení COM(2025) 838",
+        "url": "https://eur-lex.europa.eu/legal-content/CS/TXT/?uri=CELEX:52025PC0838"
+      }
+    ]
   }
 }
