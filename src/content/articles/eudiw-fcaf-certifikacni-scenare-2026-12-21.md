@@ -6,6 +6,8 @@ tags: [eudiw, certifikace, fcaf, oid4vci, oid4vp, soukromi, interoperabilita]
 draft: false
 ---
 
+> **Aktualizace 28. 12. 2026:** [Přečtěte si novější verzi článku](/clanky/eudiw-fcaf-certifikacni-scenare-2026-12-28), která zahrnuje také pracovní návrh FCAF, odlišuje jej od formálně vydané bety a popisuje aktuální testy i zbývající mezery v pokrytí.
+
 Dne 17. prosince 2026 zveřejnil projekt evropské peněženky digitální identity první beta verzi **Functional Conformance Assessment Framework (FCAF), v0.1.0-beta.1**. Jde o první společnou revidovanou sadu testů funkční shody, která má pomoci sjednotit posuzování různých implementací [[EUDIW]] napříč členskými státy. Sada je zajímavá také pro zadavatele a produktové týmy: dovoluje nahlédnout do toho, jak konkrétně má peněženka reagovat při interakci s uživatelem, vydavatelem dokladu nebo službou požadující údaje.
 
 **Nejde však ještě o úplnou certifikační sadu.** Beta ověřuje především vydávání a prezentaci potvrzení; mnoho požadavků na uživatelské funkce zůstává bez referenčních testů. Tento článek vychází z vydaného tagu, nikoli z průběžně měněného pracovního návrhu, a shrnuje stav k 21. prosinci 2026.
